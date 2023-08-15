@@ -1,5 +1,5 @@
 ```
-const exampleGames = {
+const exampleGame = {
   id: "asv34a",  // randomly generated string for room id
   gameRules: {
     rounds: 10  // number of rounds
