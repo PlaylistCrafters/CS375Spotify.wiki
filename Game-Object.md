@@ -12,6 +12,7 @@ const exampleGame = {
       topSongIds: ["1", "2", "3", "4"],
       topArtistIds:  ["1", "2", "3", "4"],
       points: 2,
+      isHost: true,
     },
     "bgh4123131": {
       id: "bgh4123131",
@@ -19,6 +20,7 @@ const exampleGame = {
       topSongIds: ["2", "3"],
       topArtistIds:  ["1", "4"],
       points: 3,
+      isHost: true,
     },
   },
   questions: [
