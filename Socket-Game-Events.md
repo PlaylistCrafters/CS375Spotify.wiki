@@ -18,11 +18,13 @@ const exampleUpdateLobbyEvent = {
           id: "asdfg2394fa",
           displayName: "Larry",
           points: 0,
+          isHost: true,
         },
         {
           id: "bgh4123131",
           displayName: "Barry",
           points: 0,
+          isHost: false,
         },
     ]
 }
@@ -67,11 +69,13 @@ const exampleSendRoundResultsEvent = {
           id: "asdfg2394fa",
           displayName: "Larry",
           points: 3,
+          isHost: true,
         },
         {
           id: "bgh4123131",
           displayName: "Barry",
           points: 2,
+          isHost: false,
         },
     ]
     "roundPlayerRankings": ["asdfg2394fa", "bgh4123131"]
