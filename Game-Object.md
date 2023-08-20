@@ -4,7 +4,7 @@ const exampleGame = {
   gameRules: {
     rounds: 10,  // number of rounds
     snippetLength: 30,  // seconds up to 30
-    allowExplicit, false,  // boolean of whether to allow explicit songs in the question pool
+    allowExplicit: false,  // boolean of whether to allow explicit songs in the question pool
   },
   players: {
     // key is spotify ID
