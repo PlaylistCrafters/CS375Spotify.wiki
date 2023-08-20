@@ -2,7 +2,9 @@
 const exampleGame = {
   id: "asv34a",  // randomly generated string for room id
   gameRules: {
-    rounds: 10  // number of rounds
+    rounds: 10,  // number of rounds
+    snippetLength: 30,  // seconds up to 30
+    allowExplicit, false,  // boolean of whether to allow explicit songs in the question pool
   },
   players: {
     // key is spotify ID
